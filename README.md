@@ -7,6 +7,7 @@ transform markdown to html in Svelte files via explicit [tagged template](https:
 [![See on bundlephobia](https://npmx.dev/api/registry/badge/size/svelte-md-template)](https://bundlephobia.com/package/svelte-md-template)
 [![See code coverage](https://codecov.io/github/vnphanquang/svelte-md-template/graph/badge.svg)](https://codecov.io/github/vnphanquang/svelte-md-template)
 [![See license](https://npmx.dev/api/registry/badge/license/svelte-md-template)](https://github.com/vnphanquang/svelte-md-template/blob/main/LICENSE)
+[![MadeWithSvelte.com shield](https://madewithsvelte.com/storage/repo-shields/6642-shield.svg)](https://madewithsvelte.com/p/svelte-md-template/shield-link)
 
 ## Installation
 
